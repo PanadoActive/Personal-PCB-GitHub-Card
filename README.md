@@ -19,3 +19,10 @@ since I was following the tutorial/instructions of it carefully. However, when i
 from other artwork. The final decision was me taking small inspiration from some arts and redesign it in my image. This is because I was actually sleep deprived from yesterday project which is the flappy
 Santa bird. 
 
+BOM:
+======
+<img width="610" height="180" alt="image" src="https://github.com/user-attachments/assets/df2dd3c8-2433-4713-b416-82d52c825b34" />
+
+Cost: $68.03
+=======
+This actually cost 68.03 dollar btw which is actually quite concerning.💀💀💀 I genuinely don't know how and why. 🤔🫪🫪
